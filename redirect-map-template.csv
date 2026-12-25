@@ -1,0 +1,4 @@
+old_url,new_url,status_code,notes
+/old-services/,/services/,301,Renamed section
+/blog/old-post/,/resources/old-post/,301,Moved to resources
+/discontinued-product/,,410,No replacement
