@@ -2,7 +2,7 @@
 
 Use this when a site changes domain, platform, URLs or design. Check redirects twice.
 
-Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/).
+Need this done for you? [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/).
 
 ## Before launch
 - [ ] Record a baseline: clicks, impressions, top pages and top queries from Search Console
@@ -37,4 +37,4 @@ Traffic can move during any migration. A checklist lowers the risk but cannot re
 
 **Free:** stuck using this checklist? [Open an issue](https://github.com/dilipkumar06/website-migration-seo-checklist/issues) and describe what happened. I'll help you there.
 
-**Done for you:** Moving or redesigning your site? I can plan and check the migration to protect your search traffic. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar01/) with your website address, and I'll suggest a package and quote.
+**Done for you:** Moving or redesigning your site? I can plan and check the migration to protect your search traffic. I've worked in SEO since 2020. [Message me on LinkedIn](https://www.linkedin.com/in/dilipkumar06/) with your website address, and I'll suggest a package and quote.
